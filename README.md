@@ -1,0 +1,1 @@
+# calculate-mean-of-the-given-list
